@@ -1,0 +1,27 @@
+name: Щось не працює
+description: Повідомити про помилку у Varto
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Це публічна сторінка. Не додавайте паролів, ключів чи знімків з особистими даними.
+  - type: textarea
+    id: what
+    attributes:
+      label: Що сталося
+      description: Що ви зробили, чого чекали і що побачили
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версія Varto
+      description: «Налаштування…» → «Основне» → «Оновлення»
+      placeholder: "1.1"
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac і версія macOS
+      placeholder: MacBook Air M2, macOS 27.3
