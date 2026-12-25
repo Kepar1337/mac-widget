@@ -2,6 +2,8 @@
 
 <h1 align="center">Varto</h1>
 
+<p align="center"><b>Українська</b> · <a href="README.en.md">English</a></p>
+
 <p align="center">Навантаження, батарея, диски, ліміти ШІ, звук і Dynamic Island в одному значку рядка меню.</p>
 
 <p align="center">
