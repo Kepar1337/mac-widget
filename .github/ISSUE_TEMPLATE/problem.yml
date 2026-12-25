@@ -16,8 +16,8 @@ body:
     id: version
     attributes:
       label: Версія Varto
-      description: «Налаштування…» → «Основне» → «Оновлення»
-      placeholder: "1.1"
+      description: «Налаштування…» → «Про програму»
+      placeholder: "1.7"
     validations:
       required: true
   - type: input
