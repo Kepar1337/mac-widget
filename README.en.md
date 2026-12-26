@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Kepar1337/mac-widget/releases/latest"><img src="https://img.shields.io/github/v/release/Kepar1337/mac-widget?label=version&color=24439B" alt="Latest version"></a>
+  <a href="https://github.com/Kepar1337/mac-widget/releases"><img src="https://img.shields.io/github/downloads/Kepar1337/mac-widget/mac-widget.dmg?displayAssetName=false&label=downloads&color=24439B" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/macOS-14.2%2B-24439B" alt="macOS 14.2 or later">
   <img src="https://img.shields.io/badge/Apple%20silicon-M1%2B-24439B" alt="Apple silicon, M1 or newer">
 </p>
