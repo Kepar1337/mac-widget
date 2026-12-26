@@ -2,6 +2,12 @@
 
 [Українською](CHANGELOG.md)
 
+## 1.10 · 2026-12-27
+
+### What's new
+
+- Fan control next to the processor temperature: choose a sensor, a temperature and a speed, and Varto speeds up the fans when your Mac gets warm. It needs a separate service and an administrator password. Works on Macs with fans and an M5 chip or newer.
+
 ## 1.9 · 2026-12-26
 
 ### What's new
