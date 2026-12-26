@@ -1,0 +1,27 @@
+name: I have an idea
+description: Suggest a feature for Varto
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Don’t include passwords, keys or screenshots with personal data.
+  - type: textarea
+    id: what
+    attributes:
+      label: What’s missing
+      description: What you’d like to have and what you’d use it for
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Varto version
+      description: Settings… → About
+      placeholder: "1.8"
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      placeholder: MacBook Air M2, macOS 27.3

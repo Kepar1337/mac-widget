@@ -1,0 +1,27 @@
+name: Є ідея
+description: Запропонувати нову функцію Varto
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Це публічна сторінка. Не додавайте паролів, ключів чи знімків з особистими даними.
+  - type: textarea
+    id: what
+    attributes:
+      label: Чого бракує
+      description: Що хочеться додати й навіщо це вам
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версія Varto
+      description: «Налаштування…» → «Про програму»
+      placeholder: "1.8"
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac і версія macOS
+      placeholder: MacBook Air M2, macOS 27.3
