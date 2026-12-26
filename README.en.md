@@ -120,6 +120,8 @@ Quit Varto and drag it from the Applications folder to the Trash.
 
 Something not working? [Report a problem](https://github.com/Kepar1337/mac-widget/issues/new/choose).
 
+Every version’s changes: [changelog](CHANGELOG.en.md).
+
 ---
 
 <sub>The data in the screenshots is made up. This repository holds the ready-to-use app, not its source code. Claude, Codex and Antigravity are product names of their owners. Varto is not affiliated with them.</sub>

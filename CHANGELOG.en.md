@@ -1,0 +1,126 @@
+# Varto changelog
+
+[Українською](CHANGELOG.md)
+
+## 1.9 · 2026-12-26
+
+### What's new
+
+- Scrolling screenshots: pick a window or an area, and Varto scrolls the page itself or stitches it while you scroll.
+- A built-in screenshot editor: arrows, boxes, highlighter, text, step numbers, emoji, pixelation, cover-up, spotlight, ruler, crop, rotation, layers, color adjustments, backgrounds with shadow, watermark, and compression that shows the file size first.
+- After a screenshot, a card appears in the island: edit, copy, save, pin on top, grab the text, share, or drag it into another app.
+- New Screenshots settings: capture delay, frozen screen, pointer, format, folder, subfolder and file name templates, plus the order and keys of the editor’s tools.
+- Music now shows right in Dynamic Island. If AI is working at the same time, you choose what to see: AI agents or music.
+- A redesigned player: larger artwork, a waveform, seeking and a sound output picker.
+- Fan speeds appear next to the processor temperature, if your Mac has fans.
+
+### Fixed
+
+- Bluetooth now uses its proper symbol.
+
+## 1.8 · 2026-12-26
+
+### What's new
+
+- Work Breaks: Varto reminds you to look into the distance or step away from the screen. It counts only the time you’re actually at your Mac and stays quiet during calls, video and typing. Turn it on in Settings.
+- Menu bar: drag to reorder readings and panel tabs.
+- You can replace the menu bar icon with one of 41 symbols.
+- Homebrew has its own section: all packages with search and descriptions, Update All, and updating Homebrew itself.
+- Bluetooth can turn off while your Mac sleeps, so headphones in your bag don’t connect. Turn it on in Settings.
+- Now Playing shows a player even when it’s quiet: start music or open the app right there.
+- Feedback: describe a problem or an idea right in Varto and see everything that will be sent.
+
+### Fixed
+
+- The “Mac stays awake” mark is lighter, lines up with the readings and matches the menu bar color. Choose outline or filled.
+
+## 1.7 · 2026-12-25
+
+### What's new
+
+- English interface. Varto follows your Mac’s language, and you can choose it yourself in General.
+
+### Fixed
+
+- After an update, Varto sometimes closed and didn’t reopen.
+
+## 1.6 · 2026-12-25
+
+### What's new
+
+- About: version, author, GitHub page and update controls. What’s New sits next to it with the changes in every version.
+- While AI is working, Dynamic Island opens straight on AI agents. Below you can see when limits reset and any gifted Codex resets.
+- When AI finishes, the island shows a card with the project name and duration.
+- Point at a day in the activity calendar to see tokens, cost, number of replies, model and project.
+- Menu bar: 14 readings instead of 7, your own order, three styles and a live preview. Click a reading to open its details.
+- Keep Mac awake: a main switch, a set end time, automatic while AI is working or when Varto starts, your own mark icon and color.
+- While the settings window is open, Varto appears in the Dock.
+
+### Fixed
+
+- Search in Dynamic Island closes when you click elsewhere or don’t use it for 12 seconds.
+
+## 1.5 · 2026-12-25
+
+### What's new
+
+- The Claude limit appears without a separate sign-in if you use the Code tab of the Claude app.
+
+### Fixed
+
+- Dynamic Island is narrower in every size and takes less space beside the notch when idle.
+- Words and numbers no longer break in the middle in the small and normal sizes.
+- The section title and the Today, Week and Month buttons move below the notch when they don’t fit beside it.
+
+## 1.4 · 2026-12-25
+
+### What's new
+
+- Clipboard history now keeps copied items for no longer than 10 minutes.
+- Protection from foreign code: another app can’t inject its code into Varto.
+- The Apps tab explains which sites Varto contacts to find new versions.
+
+### Fixed
+
+- More passwords stay out of clipboard history: simple passwords, logins with passwords, recovery phrases, password reset links, IBAN and CVV.
+- One-time codes in notifications are hidden even when the text doesn’t contain the word “code”.
+- If a helper process hangs, Varto ends it and data keeps updating.
+
+## 1.3 · 2026-12-25
+
+### What's new
+
+- Real macOS glass for Dynamic Island that refracts what is behind it. Choose clear or frosted in Settings.
+- A more compact island: smaller tiles, buttons and spacing, more comfortable on 13-inch displays.
+- The icon at the top of the screen shows an arrow when a new version is out.
+
+### Fixed
+
+- The island no longer opens when the pointer just passes by.
+- The Menu plate is narrower.
+- The update notification appears only when there is a version newer than yours. The old notification disappears after updating.
+
+## 1.2 · 2026-12-25
+
+### What's new
+
+- AI agents section: limits, who is working now, tokens and Claude Code activity on this Mac.
+- While Claude, Codex or Antigravity is working, the collapsed Dynamic Island shows its icon and a timer. When nobody is working, it shows the limit of whoever worked last.
+- A Menu plate on hover when the island opens on click.
+- Dynamic Island settings in four tabs: custom size, side buttons, glass, outline, shape, first section, closing time.
+- What’s new and what’s fixed is shown before you update.
+
+### Fixed
+
+- A second click on the icon closes the panel.
+- Tools in the island no longer collapse right after opening.
+- The “Memory” label no longer wraps to a new line.
+- An open installer file is no longer counted as a disk.
+- GPU temperature appears when the graphics wake up; without a sensor there is no tile.
+- Claude Code from the Claude app is now found automatically, and Varto tells you if a sign-in is needed.
+
+## 1.1 · 2026-12-24
+
+### What's new
+
+- New name, Varto, and a new icon.
