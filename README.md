@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Apple%20silicon-M1%2B-24439B" alt="Процесор Apple M1 або новіший">
 </p>
 
-<h3 align="center"><a href="https://github.com/Kepar1337/mac-widget/releases/latest/download/mac-widget.dmg">Завантажити для Mac</a></h3>
+<h3 align="center"><a href="https://github.com/Kepar1337/mac-widget/releases/latest/download/mac-widget.dmg">Завантажити для Mac</a> · <a href="https://varto.pages.dev/">Спробувати на сайті</a></h3>
 
 <p align="center"><a href="#можливості">Можливості</a> · <a href="#встановлення">Встановлення</a> · <a href="#оновлення">Оновлення</a> · <a href="#приватність">Приватність</a> · <a href="#запитання">Запитання</a></p>
 

@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Apple%20silicon-M1%2B-24439B" alt="Apple silicon, M1 or newer">
 </p>
 
-<h3 align="center"><a href="https://github.com/Kepar1337/mac-widget/releases/latest/download/mac-widget.dmg">Download for Mac</a></h3>
+<h3 align="center"><a href="https://github.com/Kepar1337/mac-widget/releases/latest/download/mac-widget.dmg">Download for Mac</a> · <a href="https://varto.pages.dev/en/">Try it on the site</a></h3>
 
 <p align="center"><a href="#features">Features</a> · <a href="#install">Install</a> · <a href="#updates">Updates</a> · <a href="#privacy">Privacy</a> · <a href="#questions">Questions</a></p>
 
