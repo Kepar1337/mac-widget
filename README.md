@@ -1,125 +1,131 @@
-<p align="center"><img src="assets/hero.png" alt="Varto: панель віджета в темній і світлій темах" width="100%"></p>
+<p align="center"><img src="assets/en/hero.png" alt="Varto: the panel in dark and light themes" width="100%"></p>
 
 <h1 align="center">Varto</h1>
 
-<p align="center"><b>Українська</b> · <a href="README.en.md">English</a></p>
+<p align="center"><b>English</b> · <a href="README.uk.md">Українська</a></p>
 
-<p align="center">Навантаження, батарея, диски, ліміти ШІ, звук і Dynamic Island в одному значку рядка меню.</p>
+<p align="center">System load, battery, disks, AI limits, sound and Dynamic Island in one menu bar icon.</p>
 
 <p align="center">
-  <a href="https://github.com/Kepar1337/mac-widget/releases/latest"><img src="https://img.shields.io/github/v/release/Kepar1337/mac-widget?label=%D0%B2%D0%B5%D1%80%D1%81%D1%96%D1%8F&color=24439B" alt="Остання версія"></a>
-  <a href="https://github.com/Kepar1337/mac-widget/releases"><img src="https://img.shields.io/github/downloads/Kepar1337/mac-widget/mac-widget.dmg?displayAssetName=false&label=%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D1%8C&color=24439B" alt="Кількість завантажень"></a>
-  <img src="https://img.shields.io/badge/macOS-14.2%2B-24439B" alt="macOS 14.2 або новіша">
-  <img src="https://img.shields.io/badge/Apple%20silicon-M1%2B-24439B" alt="Процесор Apple M1 або новіший">
+  <a href="https://github.com/Kepar1337/mac-widget/releases/latest"><img src="https://img.shields.io/github/v/release/Kepar1337/mac-widget?label=version&color=24439B" alt="Latest version"></a>
+  <a href="https://github.com/Kepar1337/mac-widget/releases"><img src="https://img.shields.io/github/downloads/Kepar1337/mac-widget/mac-widget.dmg?displayAssetName=false&label=downloads&color=24439B" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/macOS-14.2%2B-24439B" alt="macOS 14.2 or later">
+  <img src="https://img.shields.io/badge/Apple%20silicon-M1%2B-24439B" alt="Apple silicon, M1 or newer">
 </p>
 
-<h3 align="center"><a href="https://github.com/Kepar1337/mac-widget/releases/latest/download/mac-widget.dmg">Завантажити для Mac</a> · <a href="https://varto.pages.dev/">Спробувати на сайті</a></h3>
+<h3 align="center"><a href="https://github.com/Kepar1337/mac-widget/releases/latest/download/mac-widget.dmg">Download for Mac</a> · <a href="https://varto.pages.dev/en/">Try it on the site</a></h3>
 
-<p align="center"><a href="#можливості">Можливості</a> · <a href="#встановлення">Встановлення</a> · <a href="#оновлення">Оновлення</a> · <a href="#приватність">Приватність</a> · <a href="#запитання">Запитання</a></p>
+<p align="center"><a href="#features">Features</a> · <a href="#install">Install</a> · <a href="#updates">Updates</a> · <a href="#privacy">Privacy</a> · <a href="#questions">Questions</a></p>
 
-## Можливості
+## Features
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/panels-dark.png">
-  <img src="assets/panels-light.png" alt="Вкладки «Система», «Живлення» та «Ліміти»">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/en/panels-dark.png">
+  <img src="assets/en/panels-light.png" alt="The System, Power and Limits tabs">
 </picture>
 
 | | |
 |---|---|
-| **Система** | Процесор, графіка, памʼять, мережа й температури з графіками. Видно, які програми навантажують Mac |
-| **Живлення** | Заряд, стан і температура батареї, споживання у ватах. Може не давати Mac заснути на заданий час |
-| **Диски** | Вільне місце, швидкість читання й запису, стан SMART для внутрішніх і зовнішніх дисків |
-| **Ліміти ШІ** | Скільки використано в Claude, Codex та Antigravity і коли ліміт оновиться |
-| **Звук** | Вибір пристроїв і окрема гучність для кожної програми |
-| **Вікна** | Перемикач вікон із мініатюрами та перегляд вікон у Dock |
-| **Інструменти** | Знімок екрана, текст із зображення, піпетка, посилання без стеження |
+| **System** | CPU, GPU, memory, network and temperatures with charts. See which apps are loading your Mac |
+| **Power** | Battery charge, health and temperature, and power use in watts. Can keep your Mac awake for as long as you set |
+| **Disks** | Free space, read and write speed, and SMART status for internal and external disks |
+| **AI limits** | How much of your Claude, Codex and Antigravity limits you have used, and when they reset |
+| **Sound** | Choose devices and set the volume of each app separately |
+| **Windows** | A window switcher with thumbnails, and window previews in the Dock |
+| **Tools** | Screenshots, text from images, a color picker and links without tracking |
 
 ### Dynamic Island
 
-<img src="assets/island.png" alt="Розкритий Dynamic Island: меню розділів і таймер">
+<img src="assets/en/island.png" alt="The expanded Dynamic Island: the section menu and the timer">
 
-Музика, таймер, сповіщення, буфер обміну, календар і недавні знімки вгорі екрана. Вмикається в налаштуваннях.
+Music, timer, notifications, clipboard, calendar and recent screenshots at the top of the screen. Turn it on in Settings.
 
-### Налаштування
+### Settings
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/settings-dark.png">
-  <img src="assets/settings-light.png" alt="Вікно налаштувань Varto" width="620">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/en/settings-dark.png">
+  <img src="assets/en/settings-light.png" alt="The Varto settings window" width="620">
 </picture>
 </p>
 
-Світла, темна або системна тема. Зайві вкладки можна сховати, а для розділів є гарячі клавіші.
+Light, dark or system theme. You can hide the tabs you don’t need and set keyboard shortcuts.
 
-## Встановлення
+The interface is in English and Ukrainian. Varto is in Ukrainian if Ukrainian is among your Mac’s languages, and in English otherwise. To change this, open Settings… → General → Language.
 
-Потрібен Mac із процесором Apple (M1 або новіший) і macOS 14.2 чи новіша.
+<a id="встановлення"></a>
 
-1. [Завантажте Varto](https://github.com/Kepar1337/mac-widget/releases/latest/download/mac-widget.dmg), відкрийте файл і перетягніть програму на теку «Програми».
-2. Запустіть Varto з теки «Програми». macOS напише, що не може перевірити програму. Натисніть «Готово».
-3. Відкрийте «Системні параметри» → «Приватність і безпека», прокрутіть до розділу «Безпека» й натисніть «Усе одно відкрити». Потрібен пароль від Mac.
-4. Угорі праворуч зʼявиться значок V з крапкою. Клацніть його, щоб відкрити панель.
+## Install
+
+<sub>Українською: <a href="README.uk.md#встановлення">як установити</a></sub>
+
+You need a Mac with Apple silicon (M1 or newer) and macOS 14.2 or later.
+
+1. [Download Varto](https://github.com/Kepar1337/mac-widget/releases/latest/download/mac-widget.dmg), open the file and drag the app onto the Applications folder. If your Mac is in English, that folder may be labeled “Програми” in this window.
+2. Open Varto from the Applications folder. macOS will say it can’t verify the app. Click Done.
+3. Open System Settings → Privacy & Security, scroll down to Security and click Open Anyway. You will need your Mac’s password.
+4. A V icon with a dot appears at the top right. Click it to open the panel.
 
 > [!NOTE]
-> Крок 3 потрібен один раз. Varto підписано власним сертифікатом автора, але не перевірено в Apple, тому macOS просить підтвердити перший запуск.
+> You only need step 3 once. Varto is signed with the author’s own certificate but isn’t notarized by Apple, so macOS asks you to confirm the first launch.
 
-## Оновлення
+## Updates
 
-Varto раз на добу сам шукає нову версію і показує сповіщення. Перевірити одразу можна тут: «Налаштування…» → «Про програму» → «Перевірити оновлення».
+Varto looks for a new version once a day and shows a notification. To check right away, open Settings… → About → Check for Updates.
 
-Перед установленням Varto звіряє підпис. Файл, який підписав хтось інший, він відхилить. Що змінилося, описано на сторінці [версій](https://github.com/Kepar1337/mac-widget/releases).
+Before installing an update, Varto checks its signature and rejects a file signed by anyone else. The [releases page](https://github.com/Kepar1337/mac-widget/releases) lists what changed.
 
-## Приватність
+## Privacy
 
-- Дані про ваш Mac залишаються на ньому. Реєстрації та збору статистики немає.
-- Раз на добу Varto питає в GitHub номер нової версії.
-- Вкладка «Програми», якщо вона є, питає в інтернеті номери нових версій ваших програм.
-- Ліміти ШІ він бере з установлених Claude Code, Codex та Antigravity. Паролів не бачить.
-- Історія буфера обміну вимкнена, доки ви її не ввімкнете. Вона живе лише в памʼяті й зникає після виходу. Те, що схоже на пароль, ключ чи токен, пропускається.
+- Data about your Mac stays on it. There is no sign-up and no analytics.
+- Once a day, Varto asks GitHub for the latest version number.
+- The Apps tab, if you have it, looks up the latest versions of your apps online.
+- AI limits come from Claude Code, Codex and Antigravity installed on your Mac. Varto doesn’t see your passwords.
+- Clipboard history is off until you turn it on. It is kept only in memory and disappears when you quit. Anything that looks like a password, key or token is skipped.
 
-### Дозволи macOS
+### macOS permissions
 
-Усі необовʼязкові: без них не працюватиме лише відповідна функція.
+All of them are optional. Without one, only the feature that needs it won’t work.
 
-| Дозвіл | Для чого |
+| Permission | What it’s for |
 |---|---|
-| Доступність | Перемикач вікон, перегляд у Dock, сповіщення в острівці |
-| Запис екрана | Мініатюри вікон, знімки, текст із зображення |
-| Запис звуку системи | Окрема гучність для програм |
-| Календар | Найближчі події в острівці |
-| Теки «Завантаження» та «Робочий стіл» | Нові завантаження й недавні знімки в острівці |
-| Сповіщення | Попередження та звістка про нову версію |
+| Accessibility | Window switcher, Dock previews, notifications in the island |
+| Screen Recording | Window thumbnails, screenshots, text from images |
+| System Audio Recording | Separate volume for each app |
+| Calendar | Upcoming events in the island |
+| Downloads and Desktop folders | New downloads and recent screenshots in the island |
+| Notifications | Alerts and news about a new version |
 
-## Запитання
+## Questions
 
 <details>
-<summary><b>Чому не видно лімітів ШІ?</b></summary>
+<summary><b>Why don’t I see my AI limits?</b></summary>
 
-На Mac має бути Claude Code, Codex або Antigravity, і в них треба ввійти. Сайт чи застосунок чату лічильників не віддає.
+You need Claude Code, Codex or Antigravity on your Mac, and you need to be signed in to it. The chat websites and apps don’t share these numbers.
 </details>
 
 <details>
-<summary><b>Чому немає вкладки «Програми»?</b></summary>
+<summary><b>Why is there no Apps tab?</b></summary>
 
-Вона показує версії та оновлення програм і зʼявляється лише на Mac з інструментами розробника Apple.
+It shows app versions and updates, and appears only on a Mac with Apple’s developer tools installed.
 </details>
 
 <details>
-<summary><b>Оновлення не встановилося. Що робити?</b></summary>
+<summary><b>An update didn’t install. What should I do?</b></summary>
 
-Натисніть «Вийти» внизу панелі, [завантажте останню версію](https://github.com/Kepar1337/mac-widget/releases/latest/download/mac-widget.dmg) і перетягніть її на «Програми» із заміною.
+Click Quit at the bottom of the panel, [download the latest version](https://github.com/Kepar1337/mac-widget/releases/latest/download/mac-widget.dmg) and drag it onto Applications, replacing the old one.
 </details>
 
 <details>
-<summary><b>Як видалити?</b></summary>
+<summary><b>How do I uninstall it?</b></summary>
 
-Вийдіть із Varto та перетягніть його з теки «Програми» в Кошик.
+Quit Varto and drag it from the Applications folder to the Trash.
 </details>
 
-Щось не працює? [Опишіть проблему](https://github.com/Kepar1337/mac-widget/issues/new/choose).
+Something not working? [Report a problem](https://github.com/Kepar1337/mac-widget/issues/new/choose).
 
-Усі зміни за версіями: [історія змін](CHANGELOG.md).
+Every version’s changes: [changelog](CHANGELOG.en.md).
 
 ---
 
-<sub>Дані на знімках вигадані. Тут лежить готова програма, коду в репозиторії немає. Claude, Codex та Antigravity є назвами продуктів їхніх власників, Varto з ними не повʼязаний.</sub>
+<sub>The data in the screenshots is made up. This repository holds the ready-to-use app, not its source code. Claude, Codex and Antigravity are product names of their owners. Varto is not affiliated with them.</sub>
