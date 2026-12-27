@@ -2,6 +2,20 @@
 
 [Українською](CHANGELOG.md)
 
+## 1.12 · 2026-12-27
+
+### What's new
+
+- Activity: cost, tokens, model and project of the selected day now appear to the right of the squares, no more scrolling down.
+- The calendar is interactive: a month with event dots, an event card, one-click joining of calls, moving and deleting. Add an event in one line: “Lunch tomorrow 13:00”.
+- Window switcher: thumbnails, large icons or a list, four sizes, search by name, windows of one app with ⌘`, select on hover, exclusions and a pause for games. Close or minimize a window, hide or quit an app right from the switcher.
+- Dock preview: its own size and background density, a look without titles, live thumbnails, open and hide delays, a full screen button, an action for clicking the active app, and exclusions.
+- Mixer: balance, microphone mute with a hotkey, “Only this app” and “Reset all”. If you like, other apps get quieter by themselves while you talk.
+- Editor: step history, tilt and resize, straightening a photographed sheet or screen, shadows and highlights, noise, color shift, sepia and negative, two-ended arrows, filled shapes and smooth blur.
+- The editor opens images from disk: arrows go through the folder, and “Image Info” shows camera details.
+- Feedback without a GitHub account: write right in Varto and click “Send”.
+- Varto looks for a new version twice a day instead of once.
+
 ## 1.11 · 2026-12-27
 
 ### What's new

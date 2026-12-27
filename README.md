@@ -71,14 +71,15 @@ You need a Mac with Apple silicon (M1 or newer) and macOS 14.2 or later.
 
 ## Updates
 
-Varto looks for a new version once a day and shows a notification. To check right away, open Settings… → About → Check for Updates.
+Varto looks for a new version twice a day and shows a notification. To check right away, open Settings… → About → Check for Updates.
 
 Before installing an update, Varto checks its signature and rejects a file signed by anyone else. The [releases page](https://github.com/Kepar1337/mac-widget/releases) lists what changed.
 
 ## Privacy
 
 - Data about your Mac stays on it. There is no sign-up and no analytics.
-- Once a day, Varto asks GitHub for the latest version number.
+- Twice a day, Varto asks GitHub for the latest version number.
+- Feedback is sent only when you click Send. The author receives it in Telegram, and the server stores nothing.
 - The Apps tab, if you have it, looks up the latest versions of your apps online.
 - AI limits come from Claude Code, Codex and Antigravity installed on your Mac. Varto doesn’t see your passwords.
 - Clipboard history is off until you turn it on. It is kept only in memory and disappears when you quit. Anything that looks like a password, key or token is skipped.
@@ -92,7 +93,7 @@ All of them are optional. Without one, only the feature that needs it won’t wo
 | Accessibility | Window switcher, Dock previews, notifications in the island |
 | Screen Recording | Window thumbnails, screenshots, text from images |
 | System Audio Recording | Separate volume for each app |
-| Calendar | Upcoming events in the island |
+| Calendar | Events in the island: view, add, move |
 | Downloads and Desktop folders | New downloads and recent screenshots in the island |
 | Notifications | Alerts and news about a new version |
 
