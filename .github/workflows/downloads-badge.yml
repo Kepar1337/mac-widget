@@ -1,0 +1,36 @@
+# Draws the downloads badge for the READMEs and keeps it on the "badges" branch.
+# Only mac-widget.dmg is counted: latest.json is fetched by every update check.
+name: Downloads badge
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: downloads-badge
+
+jobs:
+  badge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          REMOTE: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: |
+          set -euo pipefail
+          n=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
+            --jq '.[].assets[] | select(.name == "mac-widget.dmg") | .download_count' | awk '{s += $1} END {print s + 0}')
+          mkdir badges && cd badges
+          get() { curl -fsS --retry 5 --retry-all-errors --max-time 20 -o "$2" "https://badgen.net/badge/$1/$n/24439B"; grep -q '<svg' "$2"; }
+          get downloads downloads.svg
+          get '%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D1%8C' downloads-uk.svg
+          git init -q -b badges
+          git add .
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "Downloads: $n"
+          git push -qf "$REMOTE" badges

@@ -7,10 +7,10 @@
 <p align="center">Навантаження, батарея, диски, ліміти ШІ, звук і Dynamic Island в одному значку рядка меню.</p>
 
 <p align="center">
-  <a href="https://github.com/Kepar1337/mac-widget/releases/latest"><img src="https://img.shields.io/github/v/release/Kepar1337/mac-widget?label=%D0%B2%D0%B5%D1%80%D1%81%D1%96%D1%8F&color=24439B" alt="Остання версія"></a>
-  <a href="https://github.com/Kepar1337/mac-widget/releases"><img src="https://img.shields.io/github/downloads/Kepar1337/mac-widget/mac-widget.dmg?displayAssetName=false&label=%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D1%8C&color=24439B" alt="Кількість завантажень"></a>
-  <img src="https://img.shields.io/badge/macOS-14.2%2B-24439B" alt="macOS 14.2 або новіша">
-  <img src="https://img.shields.io/badge/Apple%20silicon-M1%2B-24439B" alt="Процесор Apple M1 або новіший">
+  <a href="https://github.com/Kepar1337/mac-widget/releases/latest"><img src="https://badgen.net/github/release/Kepar1337/mac-widget/latest?label=%D0%B2%D0%B5%D1%80%D1%81%D1%96%D1%8F&color=24439B" alt="Остання версія"></a>
+  <a href="https://github.com/Kepar1337/mac-widget/releases"><img src="https://raw.githubusercontent.com/Kepar1337/mac-widget/badges/downloads-uk.svg" alt="Кількість завантажень"></a>
+  <img src="https://badgen.net/badge/macOS/14.2%2B/24439B" alt="macOS 14.2 або новіша">
+  <img src="https://badgen.net/badge/Apple%20silicon/M1%2B/24439B" alt="Процесор Apple M1 або новіший">
 </p>
 
 <h3 align="center"><a href="https://github.com/Kepar1337/mac-widget/releases/latest/download/mac-widget.dmg">Завантажити для Mac</a> · <a href="https://varto.pages.dev/">Спробувати на сайті</a></h3>

@@ -7,10 +7,10 @@
 <p align="center">System load, battery, disks, AI limits, sound and Dynamic Island in one menu bar icon.</p>
 
 <p align="center">
-  <a href="https://github.com/Kepar1337/mac-widget/releases/latest"><img src="https://img.shields.io/github/v/release/Kepar1337/mac-widget?label=version&color=24439B" alt="Latest version"></a>
-  <a href="https://github.com/Kepar1337/mac-widget/releases"><img src="https://img.shields.io/github/downloads/Kepar1337/mac-widget/mac-widget.dmg?displayAssetName=false&label=downloads&color=24439B" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/macOS-14.2%2B-24439B" alt="macOS 14.2 or later">
-  <img src="https://img.shields.io/badge/Apple%20silicon-M1%2B-24439B" alt="Apple silicon, M1 or newer">
+  <a href="https://github.com/Kepar1337/mac-widget/releases/latest"><img src="https://badgen.net/github/release/Kepar1337/mac-widget/latest?label=version&color=24439B" alt="Latest version"></a>
+  <a href="https://github.com/Kepar1337/mac-widget/releases"><img src="https://raw.githubusercontent.com/Kepar1337/mac-widget/badges/downloads.svg" alt="Downloads"></a>
+  <img src="https://badgen.net/badge/macOS/14.2%2B/24439B" alt="macOS 14.2 or later">
+  <img src="https://badgen.net/badge/Apple%20silicon/M1%2B/24439B" alt="Apple silicon, M1 or newer">
 </p>
 
 <h3 align="center"><a href="https://github.com/Kepar1337/mac-widget/releases/latest/download/mac-widget.dmg">Download for Mac</a> · <a href="https://varto.pages.dev/en/">Try it on the site</a></h3>
