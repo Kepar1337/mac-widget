@@ -2,6 +2,25 @@
 
 [Українською](CHANGELOG.md)
 
+## 1.11 · 2026-12-27
+
+### What's new
+
+- “All features” section: what Varto can do, what is on and which permission is missing, in one list.
+- A new player in Dynamic Island: real cover art with a matching background, volume at hand, shuffle and repeat, and 10-second jumps for videos. Choose the sound output from a list of connected devices, as in macOS.
+- The clipboard has a quick window: search, pinned items, and ⌘1–⌘9 paste straight into your app. In settings: images and files, excluded apps, number of items, how long to keep them, list or cards, the last item in the menu bar and clearing the system clipboard.
+- QR codes and barcodes: a card shows what's inside and offers the right action. Open a link, copy a Wi-Fi password, add a contact or an event.
+- Read text from a selected area, not only from the whole screenshot.
+- Display control: brightness of external monitors, their speaker volume, dimming and extra brightness on XDR displays.
+- Fans: a temperature curve and a steady speed. The feature is marked as beta, and you can send readings to the author. The service needs to be installed again.
+- The screenshot editor has a delete button.
+
+### Fixed
+
+- Long screenshots no longer scroll the page by themselves: only the “Auto” button does that.
+- Auto enhance moves the sliders and marks the changed ones, so you can see what it did.
+- QR codes are read even when they are pale, small, light on dark or have no white margin.
+
 ## 1.10 · 2026-12-27
 
 ### What's new
