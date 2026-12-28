@@ -2,6 +2,12 @@
 
 [Українською](CHANGELOG.md)
 
+## 1.13 · 2026-12-28
+
+### What's new
+
+- The island on the display you need: with the notch, main, external, wherever the pointer is, or on all of them at once. Choose it at the top of Settings… → Dynamic Island.
+
 ## 1.12.1 · 2026-12-28
 
 ### Fixed
