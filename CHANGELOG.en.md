@@ -2,6 +2,12 @@
 
 [Українською](CHANGELOG.md)
 
+## 1.12.1 · 2026-12-28
+
+### Fixed
+
+- Power: plugging in the charger no longer makes consumption jump to billions of watts, and the graph stays correct.
+
 ## 1.12 · 2026-12-27
 
 ### What's new
