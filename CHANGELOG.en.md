@@ -2,6 +2,18 @@
 
 [Українською](CHANGELOG.md)
 
+## 1.14 · 2026-12-29
+
+### What's new
+
+- A mouse button can be a shortcut: the wheel or a side button, without ⌘, ⌃ or ⌥.
+
+### Fixed
+
+- Shortcuts: you can now record combinations that macOS uses, such as ⇧⌘4. Before, they never reached Varto.
+- If macOS already uses a combination, Varto says so and opens the right settings.
+- A hint shows what to press while a shortcut is being recorded.
+
 ## 1.13.1 · 2026-12-29
 
 ### Fixed
