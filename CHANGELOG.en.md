@@ -2,6 +2,24 @@
 
 [Українською](CHANGELOG.md)
 
+## 1.15 · 2026-12-31
+
+### What's new
+
+- Clipboard: point at an entry or select it with the arrow keys, and Varto shows a large picture or more of the text.
+- Text is copied and pasted with its formatting: bold, colors, links and tables.
+- The preview lists the app, the picture's dimensions and size or the number of characters, and the copy time. Pictures and files can be turned on in the clipboard settings.
+- ⌘1–⌘9 now paste entries from the island too, and the Cards view works there as well.
+- Varto tells you when a copy was not saved because it looks like a password or is too long.
+
+### Fixed
+
+- The clipboard switch in the island is no longer gray when it is on.
+- Hyphenated words and years, such as “Jean-Pierre” or “2026”, are no longer taken for passwords.
+- A copy made right before switching apps is now credited to the right app, so the “Don't record from apps” exception holds.
+- ⌘⌫ while searching erases what you typed instead of the entry.
+- Recording a shortcut stops when you move to another settings section.
+
 ## 1.14 · 2026-12-29
 
 ### What's new
