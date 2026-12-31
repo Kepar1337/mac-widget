@@ -2,6 +2,25 @@
 
 [Українською](CHANGELOG.md)
 
+## 1.16 · 2026-12-31
+
+### What's new
+
+- Make each tab your own: the sliders button at the top of the panel opens a list where you reorder and hide sections and pick what they show.
+- Disks do more: choose a disk, see drive health (temperature, life left, written, read, hours in use), data read and written since launch, eject external disks and open quick tools.
+- Two color modes: Vivid, the default, and Calmer, where blue marks only what is selected or clickable. General → Appearance.
+- Clean links can now be customized: rules for each site, your own sites and tags, and cleaning a link by hand.
+- If you like, Varto replaces Google, Facebook, Instagram, YouTube, Reddit and Steam redirect pages with the real address.
+- Monitor speakers: Varto detects whether a monitor has them, shows their volume and can hand them the volume keys. No speakers, no slider.
+- The “Beta” tag is blue, so it is easier to spot.
+
+### Fixed
+
+- “Update Homebrew” is active only when there really is a new version, and Varto shows its number. “Check” now only checks and no longer updates Homebrew itself.
+- After an update only the new version's changes are open; earlier versions are collapsed and open with a click.
+- Brightness keys for the display under the pointer also work with keyboards that send them differently. With ⌥⇧ the step is four times smaller.
+- Option pickers use the same blue as the rest of Varto.
+
 ## 1.15 · 2026-12-31
 
 ### What's new
