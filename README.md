@@ -4,7 +4,7 @@
 
 <p align="center"><b>English</b> · <a href="README.uk.md">Українська</a></p>
 
-<p align="center">System load, battery, disks, AI limits, sound and Dynamic Island in one menu bar icon.</p>
+<p align="center">System load, battery, disks, AI limits, sound, screenshots, clipboard and Dynamic Island in one menu bar icon.</p>
 
 <p align="center">
   <a href="https://github.com/Kepar1337/mac-widget/releases/latest"><img src="https://badgen.net/github/release/Kepar1337/mac-widget/latest?label=version&color=24439B" alt="Latest version"></a>
@@ -19,37 +19,66 @@
 
 ## Features
 
+### Panel
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/en/panels-dark.png">
-  <img src="assets/en/panels-light.png" alt="The System, Power and Limits tabs">
+  <img src="assets/en/panels-light.png" alt="The System tab, its section editor and the Disks tab">
 </picture>
 
 | | |
 |---|---|
 | **System** | CPU, GPU, memory, network and temperatures with charts. See which apps are loading your Mac |
-| **Power** | Battery charge, health and temperature, and power use in watts. Can keep your Mac awake for as long as you set |
-| **Disks** | Free space, read and write speed, and SMART status for internal and external disks |
-| **AI limits** | How much of your Claude, Codex and Antigravity limits you have used, and when they reset |
-| **Sound** | Choose devices and set the volume of each app separately |
-| **Windows** | A window switcher with thumbnails, and window previews in the Dock |
-| **Tools** | Screenshots, text from images, a color picker and links without tracking |
+| **Power** | Battery charge, health and temperature, and power use in watts. Keeps your Mac awake for a set time or while AI is working |
+| **Disks** | Free space, read and write speed, drive health: temperature, life left, data written. External disks can be ejected here |
+| **AI&nbsp;limits** | How much of your Claude, Codex and Antigravity limits you have used, when they reset, and your activity by day |
+| **Sound** | Pick devices, set volume, balance and output for each app, mute the microphone with a shortcut |
+| **Apps** | Versions and updates of your apps, including those from Homebrew |
+
+The sliders button at the top of the panel lets you reorder and hide the sections of each tab and choose what they show.
 
 ### Dynamic Island
 
-<img src="assets/en/island.png" alt="The expanded Dynamic Island: the section menu and the timer">
+<img src="assets/en/island.png" alt="Dynamic Island: the section menu, the player and the calendar">
 
-Music, timer, notifications, clipboard, calendar and recent screenshots at the top of the screen. Turn it on in Settings.
+- **Player** with cover art, seeking and a choice of sound output.
+- **Calendar**: join a call in one click or add an event in one line, such as “Lunch tomorrow 13:00”.
+- **Also there**: timer, notifications, AI agents, clipboard, downloads and recent screenshots.
+- **On the display you need**: with the notch, the main one, an external one or all of them.
+
+You don’t need a Mac with a notch. Turn the island on in Settings.
+
+### Screenshots and clipboard
+
+<img src="assets/en/tools.png" alt="The screenshot editor and the clipboard window">
+
+- **Screenshots** of an area, a window, the whole screen or a long page that scrolls.
+- **Editor**: arrows, text, step numbers, blur, crop, color adjustments and backgrounds.
+- **Text, QR codes and barcodes** read right from the screen.
+- **Clipboard history** with search, pinned items, large previews and pasting with ⌘1–⌘9. Text keeps its formatting.
+- **Clean links**: tracking tags are removed when you copy an address. You can set your own rules for each site.
+
+### Windows, displays and more
+
+- **Window switcher** with thumbnails, search and exclusions, and window previews in the Dock.
+- **Displays**: brightness of external monitors, dimming, and extra brightness on XDR screens.
+- **Fans** (beta): a steady speed or a temperature curve. For Macs with fans and an M5 chip or newer.
+- **Work breaks** that stay quiet during calls and videos.
+- **Protection from an accidental ⌘Q or ⌘W**, and Bluetooth that turns off while your Mac sleeps.
+- **Your own shortcuts**, including mouse buttons.
 
 ### Settings
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/en/settings-dark.png">
-  <img src="assets/en/settings-light.png" alt="The Varto settings window" width="620">
+  <img src="assets/en/settings-light.png" alt="Varto settings, the All features section" width="620">
 </picture>
 </p>
 
-Light, dark or system theme. You can hide the tabs you don’t need and set keyboard shortcuts.
+All features are in one list, with a note when one needs a permission. A feature that is off doesn’t run in the background.
+
+Choose a light, dark or system theme, vivid or calmer colors, the menu bar icon and the readings next to it.
 
 The interface is in English and Ukrainian. Varto is in Ukrainian if Ukrainian is among your Mac’s languages, and in English otherwise. To change this, open Settings… → General → Language.
 
@@ -80,9 +109,9 @@ Before installing an update, Varto checks its signature and rejects a file signe
 - Data about your Mac stays on it. There is no sign-up and no analytics.
 - Twice a day, Varto asks GitHub for the latest version number.
 - Feedback is sent only when you click Send. The author receives it in Telegram, and the server stores nothing.
-- The Apps tab, if you have it, looks up the latest versions of your apps online.
+- The Apps tab and Homebrew, if you have them, look up the latest versions online.
 - AI limits come from Claude Code, Codex and Antigravity installed on your Mac. Varto doesn’t see your passwords.
-- Clipboard history is off until you turn it on. It is kept only in memory and disappears when you quit. Anything that looks like a password, key or token is skipped.
+- Clipboard history is off until you turn it on. It is kept in memory and disappears when you quit. Only the texts you pin stay on your Mac’s disk. Anything that looks like a password, key or token is skipped, but no app can recognize every simple password.
 
 ### macOS permissions
 
@@ -90,12 +119,15 @@ All of them are optional. Without one, only the feature that needs it won’t wo
 
 | Permission | What it’s for |
 |---|---|
-| Accessibility | Window switcher, Dock previews, notifications in the island |
-| Screen Recording | Window thumbnails, screenshots, text from images |
+| Accessibility | Window switcher, Dock previews, notifications in the island, pasting from the clipboard history, ⌘Q and ⌘W protection |
+| Screen Recording | Window thumbnails, screenshots, text and codes from the screen |
 | System Audio Recording | Separate volume for each app |
 | Calendar | Events in the island: view, add, move |
 | Downloads and Desktop folders | New downloads and recent screenshots in the island |
+| Bluetooth | Turning it off while your Mac sleeps |
 | Notifications | Alerts and news about a new version |
+
+Fan control also needs a separate service. Varto installs it only when you ask, with an administrator password, and you can remove it in Settings… → Fans.
 
 ## Questions
 
@@ -120,10 +152,10 @@ Click Quit at the bottom of the panel, [download the latest version](https://git
 <details>
 <summary><b>How do I uninstall it?</b></summary>
 
-Quit Varto and drag it from the Applications folder to the Trash.
+If you installed the fan service, first remove it in Settings… → Fans. Then quit Varto and drag it from the Applications folder to the Trash.
 </details>
 
-Something not working? [Report a problem](https://github.com/Kepar1337/mac-widget/issues/new/choose).
+Something not working? Write to the author in Settings… → Feedback, no account needed, or [report a problem on GitHub](https://github.com/Kepar1337/mac-widget/issues/new/choose).
 
 Every version’s changes: [changelog](CHANGELOG.en.md).
 
